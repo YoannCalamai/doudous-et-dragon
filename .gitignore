@@ -1,0 +1,13 @@
+drafts
+*/generated_svg
+notes
+*.md
+dist
+*/output/png
+*.pdf
+svg_commun
+illustrations/admin
+*/old
+reviews
+*.csv
+todo
