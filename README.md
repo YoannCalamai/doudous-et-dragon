@@ -45,3 +45,6 @@ Ce jeu est sous licence Creative Common (CC BY-NC-SA 4.0). Cela signifie que vou
 ### Crédits
 
 Polices : Winky Sans par [Typofactur](https://github.com/typofactur/winkysans) et Delius par Natalia Raices et Igino Marini toutes les deux sous licence SIL Open Font License.
+
+
+Les sources sont disponibles à cette adresse: https://git.marmous.net/marmous/doudous-et-dragon
