@@ -1,7 +1,3 @@
-<a name="readme-top"></a>
-
-<div align="center">
-
 # Dépôts des sources du jeu de cartes Doudous & Dragon
 
 Le jeu est disponible sur itch.io https://labmouz.itch.io/doudous-et-dragon
@@ -18,8 +14,6 @@ Executez le fichier generate.sh pour générer les fichiers pdf. Ils seront dans
 # Doudous & Dragon
 
 Un jeu de cartes coopératif, non-violent et narratif pour 3 à 5 joueurs, à partir de 7 ans.
-
-</div>
 
 ## A propos de Doudous & Dragon
 
@@ -51,5 +45,3 @@ Ce jeu est sous licence Creative Common (CC BY-NC-SA 4.0). Cela signifie que vou
 ### Crédits
 
 Polices : Winky Sans par [Typofactur](https://github.com/typofactur/winkysans) et Delius par Natalia Raices et Igino Marini toutes les deux sous licence SIL Open Font License.
-
-<p align="right"><a href="#readme-top">Back to top</a></p>
